@@ -1,0 +1,51 @@
+id,date,category,product,quantity,price,total
+1,2026-05-01,Electronics,Laptop,1,1000.00,1000.00
+2,2026-05-01,Clothing,T-Shirt,2,20.00,40.00
+3,2026-05-01,Groceries,Apple,10,0.50,5.00
+4,2026-05-02,Electronics,Smartphone,1,500.00,500.00
+5,2026-05-02,Clothing,Jeans,1,50.00,50.00
+6,2026-05-03,Groceries,Milk,2,1.50,3.00
+7,2026-05-03,Electronics,Headphones,1,100.00,100.00
+8,2026-05-04,Clothing,Jacket,1,80.00,80.00
+9,2026-05-04,Groceries,Bread,3,2.00,6.00
+10,2026-05-05,Electronics,Tablet,1,300.00,300.00
+11,2026-05-05,Clothing,Sneakers,1,60.00,60.00
+12,2026-05-06,Groceries,Banana,5,0.40,2.00
+13,2026-05-06,Electronics,Smartwatch,1,150.00,150.00
+14,2026-05-07,Clothing,Socks,3,5.00,15.00
+15,2026-05-07,Groceries,Eggs,1,3.00,3.00
+16,2026-05-08,Electronics,Monitor,1,200.00,200.00
+17,2026-05-08,Clothing,Hat,1,15.00,15.00
+18,2026-05-09,Groceries,Cheese,1,4.00,4.00
+19,2026-05-09,Electronics,Keyboard,1,50.00,50.00
+20,2026-05-10,Clothing,Gloves,1,10.00,10.00
+21,2026-05-10,Groceries,Chicken,1,7.00,7.00
+22,2026-05-11,Electronics,Mouse,1,25.00,25.00
+23,2026-05-11,Clothing,Scarf,1,12.00,12.00
+24,2026-05-12,Groceries,Beef,1,10.00,10.00
+25,2026-05-12,Electronics,Printer,1,120.00,120.00
+26,2026-05-13,Clothing,Belt,1,20.00,20.00
+27,2026-05-13,Groceries,Pork,1,8.00,8.00
+28,2026-05-14,Electronics,Router,1,60.00,60.00
+29,2026-05-14,Clothing,Tie,1,15.00,15.00
+30,2026-05-15,Groceries,Fish,1,12.00,12.00
+31,2026-05-15,Electronics,Webcam,1,40.00,40.00
+32,2026-05-16,Clothing,Sunglasses,1,30.00,30.00
+33,2026-05-16,Groceries,Rice,1,5.00,5.00
+34,2026-05-17,Electronics,Microphone,1,70.00,70.00
+35,2026-05-17,Clothing,Watch,1,100.00,100.00
+36,2026-05-18,Groceries,Pasta,2,1.50,3.00
+37,2026-05-18,Electronics,Speakers,1,80.00,80.00
+38,2026-05-19,Clothing,Wallet,1,25.00,25.00
+39,2026-05-19,Groceries,Tomato,5,0.50,2.50
+40,2026-05-01,Electronics,USB Drive,2,10.00,20.00
+41,2026-05-02,Clothing,Shorts,1,25.00,25.00
+42,2026-05-03,Groceries,Potato,4,0.60,2.40
+43,2026-05-04,Electronics,External HDD,1,80.00,80.00
+44,2026-05-05,Clothing,Sweater,1,40.00,40.00
+45,2026-05-06,Groceries,Onion,3,0.70,2.10
+46,2026-05-07,Electronics,Power Bank,1,30.00,30.00
+47,2026-05-08,Clothing,Underwear,3,8.00,24.00
+48,2026-05-09,Groceries,Carrot,4,0.50,2.00
+49,2026-05-10,Electronics,HDMI Cable,1,15.00,15.00
+50,2026-05-11,Clothing,Swimsuit,1,35.00,35.00
